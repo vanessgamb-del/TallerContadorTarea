@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    text-align: center;
+    margin-top: 50px;
+}
+
+#tareas-container {
+    margin-bottom: 20px;
+}
+
+#nueva-tarea, #selectCategoria {
+    padding: 8px;
+    margin-right: 5px;
+}
+
+#agregar-btn {
+    padding: 8px 12px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#lista-tareas {
+    list-style-type: none;
+    padding: 0;
+    width: 350px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.tarea {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-top: 5px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.completada {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.categoria {
+    font-size: 0.9em;
+    color: #555;
+}

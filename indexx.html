@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador De tareas</title>
+    <link rel="stylesheet" href="todo.css"> 
+</head>
+<body>
+<h1>MI CONTADOR DE TAREAS</h1>
+
+<h2>Mi Lista De Tareas</h2>
+    <div id="tareas-container">
+        <input type="text" id="nueva-tarea" placeholder="Escribe una tarea...">
+
+        <select id="selectCategoria">
+            <option value="">-- Categoría --</option>
+            <option value="Trabajo">💼 Trabajo</option>
+            <option value="Estudio">📚 Estudio</option>
+            <option value="Personal">🏠 Personal</option>
+            <option value="Urgente">🔴 Urgente</option>
+            <option value="Otra">📝 Otra...</option>
+        </select>
+
+        <button id="agregar-btn">Agregar</button>
+    </div>
+
+    <ul id="lista-tareas"></ul>
+
+    <p>Total de tareas: <span id="total">0</span></p>
+    <p>Tareas completadas: <span id="completadas">0</span></p>
+
+    <script src="todo.js"></script>
+</body>
+</html>
